@@ -2,6 +2,8 @@
 
 **1-Click Site Health, Security, SEO & AI Search (GEO) Audit Tool**
 
+**Live Demo:** [https://tracevane-five.vercel.app](https://tracevane-five.vercel.app)
+
 TraceVane is an open-source, zero-login website inspection tool built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS**, and **Zod**. Enter any public URL to audit HTTP redirect chains, TLS certificates, security headers, classic SEO tags, and AI Search / GEO readiness in seconds.
 
 ## Features
